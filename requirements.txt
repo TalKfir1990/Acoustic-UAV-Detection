@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+joblib
+librosa
+soundfile
+tqdm
+tensorflow>=2.16
+tensorflow-hub
+ai-edge-litert
+torch
+transformers
